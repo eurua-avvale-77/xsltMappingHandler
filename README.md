@@ -12,7 +12,7 @@ To run the server, Node.js must be installed on your computer. You can download 
 
 1. **Clone** [GitHub repo](https://github.com/RolandDreger/node-xslt3-api "Go to GitHub repository") to your computer 
 
-	`git clone https://github.com/RolandDreger/node-xslt3-api.git`
+	`git clone https://github.com/eurua-avvale-77/xsltMappingHandler.git`
 
 1. **Install** node dependencies
 
@@ -55,15 +55,3 @@ var _apiRequestString = app.doScript('do shell script "' + _curlCommand + '"', S
 ```
 
 
-## License
-
-[MIT](http://www.opensource.org/licenses/mit-license.php)
-
-
-
-## Author
-
-Roland Dreger, www.rolanddreger.net
-
-
-[PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=roland%2edreger%40a1%2enet&lc=AT&item_name=Roland%20Dreger%20%2f%20Donation%20for%20script%20development%20Kirby-Data-Importer&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) Link 
